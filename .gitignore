@@ -1,9 +1,11 @@
-.venv/
-__pycache__/
-*.pyc
-.env
-.venv/
-instance/
-*.sqlite
-*.db
-venv/
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~
+
+# Optional: exclude zip if you don't want it in repo
+# *.zip
