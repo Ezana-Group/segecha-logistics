@@ -39,9 +39,9 @@ You can copy them from the original Flask project’s `segecha-logistics/static/
 
 ## Quote form
 
-The quote form in **quote.html** sends submissions to **quote@segecha.com** by email. When the user clicks **Submit**, their default email app (Outlook, Mail, Gmail, etc.) opens with a new message already addressed to quote@segecha.com and the form data in the body. The user only has to click **Send** in their email client.
+The quote form in **quote.html** uses [Formspree](https://formspree.io). When the user clicks **Submit**, the request is sent by email automatically—no email app opens. Submissions go to the address configured in your Formspree dashboard (e.g. segechagroup@gmail.com).
 
-No Formspree or other service is required. If you want to use a different address, change `quote@segecha.com` in the form’s JavaScript (search for `mailto:quote@segecha.com` in `quote.html`).
+The form endpoint is `https://formspree.io/f/mzdavqon`. To use a different form or email, create a form at [formspree.io](https://formspree.io) and update the form `action` in `quote.html`.
 
 ## How to run locally
 
